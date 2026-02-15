@@ -1,0 +1,6 @@
+{
+    "name": "expense-tracker/app",
+    "require": {
+        "phpmailer/phpmailer": "^6.8"
+    }
+}

@@ -1,0 +1,18 @@
+# Don't commit secrets or local config
+config.php
+
+# Composer (install with: composer install)
+vendor/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temp
+*.log
+.env
+.env.local
